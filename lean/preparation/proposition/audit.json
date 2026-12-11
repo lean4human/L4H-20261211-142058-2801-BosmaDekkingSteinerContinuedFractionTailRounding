@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first metallic mean is the golden mean as explicitly stated on page twenty. The parameter zero is excluded.",
+      "clause": "positive-parameter",
+      "conclusion": "For each admitted parameter the later equality is required at every positive index of the corresponding positive orbit.",
+      "definitions": "The parameter indexes the one-parameter polynomial continued fractions of Equation Eleven and the corresponding metallic means.",
+      "dependencies": "The parameter range agrees with Equation Eleven, the metallic-mean numbering, and standard Mathlib natural numbers.",
+      "hypotheses": "The guard is a condition on the parameter for the full target and applies before choosing the positive real sequence.",
+      "nonvacuity": "Each admissible parameter has a positive orbit by the nested backward interval argument, including the first metallic mean.",
+      "quantifiers": "The outer natural-number binder with the lower guard requires the assertion for each positive integer metallic-mean index.",
+      "scope_and_credit": "Bosma, Dekking, and Steiner are the proposers of the original one-parameter conjecture restated on page eighteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The square root exceeds the parameter, so twice the positive root minus the parameter is positive, including at parameter one.",
+      "clause": "positive-metallic-root",
+      "conclusion": "This definition fixes the Beatty slope and the same real value occurs in both parts of the offset fraction.",
+      "definitions": "The positive radical root gives precisely the metallic mean in the source quadratic. The other radical root is negative.",
+      "dependencies": "The identification uses the quadratic immediately preceding Conjecture Twenty and the usual Mathlib real square root.",
+      "hypotheses": "The natural parameter is cast into the real numbers for the quadratic, square root, and subsequent arithmetic.",
+      "nonvacuity": "The discriminant is strictly positive and the specified positive root exists for every admitted positive integer parameter.",
+      "quantifiers": "A single metallic mean is defined from each admitted parameter and is held fixed across all positive indices.",
+      "scope_and_credit": "The root formula expands the metallic mean used in the original conjecture and preserves the original offset.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial step at index one is included and there is no positive-orbit requirement at index zero, which the formulas never read.",
+      "clause": "positive-forward-orbit",
+      "conclusion": "All admissible functions agree at positive indices, so the universal implication addresses the unique positive orbit specified by the source.",
+      "definitions": "The orbit starts at index one and uses the forward recurrence printed immediately after Equation Thirteen, with the natural indices cast to reals.",
+      "dependencies": "Only the positivity condition and the real recurrence are used. The asymptotic bound described after the conjecture is separate background.",
+      "hypotheses": "The antecedent requires both strictly positive terms and the exact recurrence. The successor term is positive by applying the same guard there.",
+      "nonvacuity": "For each positive parameter, set L_n = kn minus one and U_n = L_n plus n squared divided by L_(n+1), for n at least two. The backward map sends the next closed interval into the current one, and every positive orbit lies in those intervals. In logarithmic coordinates their diameters are at most log three. The derivative magnitude is n squared divided by the sum of n squared and L_n times the next tail, so it is at most n divided by two n minus one, hence at most two thirds. Nested backward images therefore give a unique compatible tail at each n at least two. The index-one term is then uniquely k minus one plus the reciprocal of the second term, which is positive also at k equal to one.",
+      "quantifiers": "The function binder covers all real sequences and the inner guard tests positivity and the forward recurrence at every positive index.",
+      "scope_and_credit": "The existence and uniqueness wording is the source prescription for selecting the orbit. The proof obligation is the rounding assertion for that orbit.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index one the numerator is one. The same positivity argument excludes a vanishing denominator even when the parameter is one.",
+      "clause": "denominator-and-backward-form",
+      "conclusion": "Multiplying and dividing by the strictly positive terms gives Equation Thirteen in one direction and the frozen forward recurrence in the other direction.",
+      "definitions": "Equation Thirteen expresses the current tail using the positive successor. Its forward rewriting subtracts the product of the parameter and index and adds one.",
+      "dependencies": "Elementary sign facts about real division establish equivalence and exclude any extra orbit from Lean real division at zero.",
+      "hypotheses": "The numerator and successor term are strictly positive. A zero or negative denominator would produce a zero or negative successor.",
+      "nonvacuity": "The compatible tails from nested positive intervals satisfy the backward identity and hence give an orbit obeying the forward hypothesis.",
+      "quantifiers": "The forward denominator and the backward identity are checked at every positive index for every admissible orbit.",
+      "scope_and_credit": "The two displayed recurrences on page eighteen describe the same one-parameter orbit. The denominator fact is a consequence of its defining conditions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality includes the first term and first metallic mean. The offset denominator is the strictly positive radical in the metallic mean formula.",
+      "clause": "termwise-floor-equality",
+      "conclusion": "The frozen proposition asserts exactly the proposed termwise integer floor equality, with the complete affine expression inside the right-hand floor.",
+      "definitions": "Both floor signs denote the integer floor. The affine argument subtracts the fraction with numerator one plus the metallic mean and denominator twice that mean minus the parameter.",
+      "dependencies": "The floor equality is the content of Conjecture Twenty. The cited first-order estimate gives background and is not a hypothesis of this equality.",
+      "hypotheses": "The equality is demanded for the positive real orbit satisfying the forward recurrence, with the fixed slope for its parameter.",
+      "nonvacuity": "The positive orbit exists at every allowed parameter and the two integer floors are defined at every required index.",
+      "quantifiers": "The final guard ranges over every positive index within the earlier universal positive-parameter and admissible-sequence binders.",
+      "scope_and_credit": "The original one-parameter offset and equality are attributed to Bosma, Dekking, and Steiner. The next-page generalization uses an arbitrary second real parameter.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8fe0d032af561a0d31c4b2240f8b7c21473dd85b8296d34a329dd888b6388abe",
+  "repository": "lean4human/L4H-20261211-142058-2801-BosmaDekkingSteinerContinuedFractionTailRounding",
+  "reviewer_operation": "site-review-nNOPGMzOQEPq3t-_yUNMOdKGwBOvorshQGwAKCo8qdo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The complete restatement on page eighteen follows the one-parameter family on page seventeen. The parameter guard, positive metallic-root definition, unique positive orbit, recurrence and exact floor equality each have a continuous frozen manuscript excerpt and a matching Lean fragment. The denominator condition and the backward recurrence follow from positivity and impose equivalent sequence requirements. Existence and uniqueness reconcile the universal orbit binder with the unique first term in the manuscript. The adjacent attribution and the bibliographic entry credit Bosma, Dekking, and Steiner. The error estimate and the two-parameter conjecture on the next page are distinct from the requested equality.",
+  "source_digest": "f3cb476d4a3d2a1e2f1c7d2c675bb996dd1c99b7f4d2e6dcf5532ff0b9506869",
+  "target_id": "proposition"
+}
