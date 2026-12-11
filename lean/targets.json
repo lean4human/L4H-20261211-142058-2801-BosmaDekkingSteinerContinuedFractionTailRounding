@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-142058-2801-BosmaDekkingSteinerContinuedFractionTailRounding",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $k$, let $\\alpha_k=(k+\\sqrt{k^2+4})/2$ be the positive root of $\\alpha_k^2=k\\alpha_k+1$. Choose the unique positive real starting value $s_1$ for which the recurrence\n$$\ns_{n+1}=\\frac{n^2}{s_n-kn+1}\n$$\nis defined and produces positive real terms for every $n\\ge1$. Does the following identity hold for every $k\\ge1$ and every $n\\ge1$?\n$$\n\\lfloor s_n\\rfloor=\\left\\lfloor \\alpha_k n-\\frac{1+\\alpha_k}{2\\alpha_k-k}\\right\\rfloor\n$$",
+          "title": "Bosma–Dekking–Steiner’s conjecture on rounding continued fraction tails",
+          "value": "The conjecture asks whether rounding the positive tails of this family of polynomial continued fractions gives a Beatty sequence with the metallic mean as its slope and the specified offset, for every parameter and every term."
+        },
+        "zh": {
+          "statement": "对每个正整数 $k$，记 $\\alpha_k=(k+\\sqrt{k^2+4})/2$ 为方程 $\\alpha_k^2=k\\alpha_k+1$ 的正根。取唯一的正实数初值 $s_1$，使得递推\n$$\ns_{n+1}=\\frac{n^2}{s_n-kn+1}\n$$\n对每个 $n\\ge1$ 都有定义，并且生成的各项均为正实数。下列等式是否对所有 $k\\ge1$ 和 $n\\ge1$ 成立？\n$$\n\\lfloor s_n\\rfloor=\\left\\lfloor \\alpha_k n-\\frac{1+\\alpha_k}{2\\alpha_k-k}\\right\\rfloor\n$$",
+          "title": "博斯马、德金和施泰纳的连分数尾项取整猜想",
+          "value": "本猜想问这一族多项式型连分数的正尾项向下取整后，是否对每个参数和每一项都与指定的 Beatty 数列相等。其斜率为对应的金属平均数，偏移量由题面给出。"
+        }
+      },
+      "source": {
+        "authors": [
+          "W. Bosma",
+          "M. Dekking",
+          "W. Steiner"
+        ],
+        "locator": "Section Four, page eighteen, Conjecture Twenty following Equation Thirteen in the paper by Fokkink and Joshi.",
+        "path": "README.md",
+        "prior_credit": "W. Bosma, M. Dekking, and W. Steiner proposed the conjecture in the final line of their Integers article, as reported by Robbert Fokkink and Gandhar Joshi, who restate it and then propose a generalization.",
+        "revision": "c12eec1ea167542589a6dfcb41fe3b466525e321",
+        "sha256": "f3cb476d4a3d2a1e2f1c7d2c675bb996dd1c99b7f4d2e6dcf5532ff0b9506869"
+      },
+      "state": "preparing",
+      "target_digest": "ff4d423fc4151f4fc905a719e28b93fbe279dd185673255b3cb9a7f07c83f7dd"
+    }
+  }
 }
