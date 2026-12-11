@@ -24,6 +24,30 @@
           "value": "本猜想问这一族多项式型连分数的正尾项向下取整后，是否对每个参数和每一项都与指定的 Beatty 数列相等。其斜率为对应的金属平均数，偏移量由题面给出。"
         }
       },
+      "review": {
+        "boundary_cases": "The first parameter and first index are included. Index zero is unused. Positivity excludes a zero forward denominator, and the root formula makes the offset denominator positive.",
+        "correspondence": {
+          "conclusion": "At every positive index, the floor of the tail equals the floor of the source affine expression with its entire stated offset.",
+          "correspondence": "The forward and backward recurrences are equivalent under the stated positivity. The closed radical and the two floors match the source definition and conclusion.",
+          "definitions": "The metallic mean is the positive root of the source quadratic. The sequence consists of positive real tails with their first term at index one.",
+          "hypotheses": "The parameter and index are positive integers. Term positivity and the exact forward recurrence impose the same orbit condition as the source.",
+          "reviewer": "site-review-nNOPGMzOQEPq3t-_yUNMOdKGwBOvorshQGwAKCo8qdo",
+          "scope": "The review covers the original one-parameter assertion in Conjecture Twenty. The next-page generalization, the error estimate and other special-case results have distinct scopes.",
+          "source_statement": "On Cloitre’s hiccup sequences, fixed arXiv version four, Section Four, page eighteen, Equation Thirteen and Conjecture Twenty with its adjacent attribution."
+        },
+        "dependencies": "The frozen target imports Mathlib. Source identification uses the family, recurrence and explicit restatement on pages seventeen and eighteen. The related fixed refutation concerns the later two-parameter assertion.",
+        "domains": "The parameter and the two index binders range over naturals guarded below by one. Tail values and the Beatty line are real, and the floor values are integers.",
+        "evidence": {
+          "audit_sha256": "a124ed090b439b755be436f258442b7bb9ddaec3f9b2836f67936cc079bd1519",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8fe0d032af561a0d31c4b2240f8b7c21473dd85b8296d34a329dd888b6388abe"
+        },
+        "nonvacuity": "For each positive parameter, set L_n = kn minus one and U_n = L_n plus n squared divided by L_(n+1), for n at least two. The backward map sends the next closed interval into the current one, and every positive orbit lies in those intervals. In logarithmic coordinates their diameters are at most log three. The derivative magnitude is n squared divided by the sum of n squared and L_n times the next tail, so it is at most n divided by two n minus one, hence at most two thirds. Nested backward images therefore give a unique compatible tail at each n at least two. The index-one term is then uniquely k minus one plus the reciprocal of the second term, which is positive also at k equal to one.",
+        "preparer": "site-publication-c12eec1ea167542589a6dfcb41fe3b466525e321",
+        "reviewer": "site-review-nNOPGMzOQEPq3t-_yUNMOdKGwBOvorshQGwAKCo8qdo",
+        "source_sha256": "f3cb476d4a3d2a1e2f1c7d2c675bb996dd1c99b7f4d2e6dcf5532ff0b9506869",
+        "target_digest": "ff4d423fc4151f4fc905a719e28b93fbe279dd185673255b3cb9a7f07c83f7dd"
+      },
       "source": {
         "authors": [
           "W. Bosma",
@@ -36,7 +60,7 @@
         "revision": "c12eec1ea167542589a6dfcb41fe3b466525e321",
         "sha256": "f3cb476d4a3d2a1e2f1c7d2c675bb996dd1c99b7f4d2e6dcf5532ff0b9506869"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "ff4d423fc4151f4fc905a719e28b93fbe279dd185673255b3cb9a7f07c83f7dd"
     }
   }
